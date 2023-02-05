@@ -23,7 +23,7 @@ Click **Add-ons** -> **Vocabulary 90** -> **Add new vocabulary sheet**.
 > * **Send on schedule** - to send emails with vocabulary automatically (also enter the desired time, emails will be sent within 1 hour of the selected time).
 > * **Sending schema** - select how many times do you want to receive each word.
 > * **Add custom dictionary URL to the end of the sentence** - the link from column _URL_ will be added to the end of each sentence in email.
-> * **Confirm reading from Gmail** - if you select this option, you'll be able to confirm amount of sentences you've read (you'll need [this Gmail add-on](https://gsuite.google.com/marketplace/app/vocabulary_90/265859594138)). Otherwise all the sentences will be supposed as read.
+> * **Confirm reading from Gmail** - if you select this option, you'll be able to confirm amount of sentences you've read. Otherwise all the sentences will be assumed as read.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-install-5.png)
 
